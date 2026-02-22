@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+venv/
+env/
+.venv/
+
+.env
+
+*.mp3
+*.wav
+*.json3
+*.vtt
+
+.DS_Store
+Thumbs.db
